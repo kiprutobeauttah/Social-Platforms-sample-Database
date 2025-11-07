@@ -8,7 +8,7 @@ This package contains a MySQL-compatible sample database for a social media plat
 
 ## Will try to reverse and create the frontend later
 
-## Quick Setup (MySQL)
+## Quick Setup (MySQL) if wont mind
 
 1. Create a database:
    ```sql
